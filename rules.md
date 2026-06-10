@@ -235,6 +235,7 @@ Any scenario violating these should be dropped:
 - **Star budget**: can't spend more stars than they have. Income = starting + accumulated SPT. Zero-score star events that loosen the ceiling: ruin (+10★ — confirmed), Lvl 3 "+5 Stars" reward (confirmed), chop forest (+1★ each; ←Forestry; 1 move, 0 score), meeting a new tribe (+3/+5/+7★ — hypothesis: `1 + 2 × met party's city count`, fits all observations so far, meaning **meet bonuses leak city counts**; teammates meeting each other also collect it), markets (late, ←Trade). Ai-Mo pays ~20% less for tech (Philosophy discount — confirmed). **City income = city level (+1 for capital)** — confirmed: each captured Lvl 1 city = +1 SPT immediately.
 - **Population threshold**: can't upgrade to Lvl N without `needed[N]` pop accumulated in that city.
 - **Upgrade to lvl N** requires current level ≥ N−1 (can only upgrade one level at a time per harvest-overflow cycle).
+- **Unit training cap = city level + 1** (user-specified): a Lvl-1 city supports **2** units, Lvl-2 → 3, Lvl-N → N+1. A city cannot train a unit that would exceed its cap. **Strong early pruner**: a Lvl-1-capital tribe already holding 2 units (e.g. start unit + one early train) is *training-locked* until it upgrades or captures — so any further +score that turn is movement/fog/harvest, **not** a new unit. (Whether the cap is strictly per-city or pools across the empire is unverified **?**.)
 
 ---
 
