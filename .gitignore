@@ -1,0 +1,17 @@
+# Your own game logs stay local. Ship only the example.
+games/*
+!games/example-3v3.md
+!games/example-3v3.tsv
+
+# Private cross-game memory. The working long-term file and dated session notes
+# stay local; only the template (memory/longterm_memory.example.md) is committed.
+memory/longterm_memory.md
+memory/[0-9]*.md
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*~
+
+# Obsidian vault config (local; workspace.json records recently-opened private files)
+.obsidian/

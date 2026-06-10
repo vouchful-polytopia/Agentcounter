@@ -1,0 +1,13 @@
+	Start	Player	Tribe	SPT	Stars	Score	Increase	Moves	Notes
+	A1	(us)	Zebasi	2	5	610	0	0
+	B1	opp-1	Yadakk	2	7	615	0	0
+	B2	opp-2	Imperius	2	5	515	0	0
+	A2	(us)	Yadakk	2	7	610	0	0
+	B3	opp-3	Bardur	2	5	515	0	0
+	A3	(us)	Cymanti	2	5	630	0	0
+T0	B1	opp-1	Yadakk	2	2	650	35	9	road, move wa1(5 fog), train wa2, end
+	B2	opp-2	Imperius	4	1	565	50	14	move wa1, fruit, fruit, ws, end
+	B3	opp-3	Bardur	4	1	565	50	22	move wa1, animal, animal, ws, end
+T1	B1	opp-1	Yadakk	2	4	675	25	32	move wa1(3 fog), move wa2(2 fog), end
+	B2	opp-2	Imperius	4	3	590	25	35	move wa1(3 fog), train wa2, end
+	B3	opp-3	Bardur	4	3	590	25	41	move wa1(3 fog), train wa2, end
